@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Muhammadiyah Mungkid | Bertumbuh, Kompak, Bahagia</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- File CSS Terpisah -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#beranda" class="logo">
+                <img src="logo-smk.png" alt="Logo SMK Muhammadiyah Mungkid">
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#beranda" class="active">Beranda</a>
+                <a href="#profil">Profil</a>
+                <a href="#jurusan">Kompetensi Keahlian</a>
+                <a href="#fasilitas">Fasilitas</a>
+                <a href="#bkk">BKK & Industri</a>
+                <a href="#kontak">Kontak</a>
+                <a href="#ppdb" class="btn-ppdb">🎓 PPDB 2027/2028</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu Navigasi">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Mencetak Generasi Vokasi Unggul, Islami & Siap Kerja</h1>
+                <p class="hero-subtitle">
+                    <strong>SMK MUHAMMADIYAH MUNGKID</strong><br>
+                    Sekolah Pusat Keunggulan - Kabupaten Magelang
+                </p>
+
+                <div class="accreditation-badge">
+                    <span class="badge-icon">🏅</span>
+                    <span>Terakreditasi A • SMK Pusat Keunggulan</span>
+                </div>
+
+                <div class="hero-buttons">
+                    <a href="#ppdb" class="btn btn-green">Daftar Sekarang (PPDB)</a>
+                    <a href="#jurusan" class="btn btn-outline">Lihat 7 Jurusan</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-box">
+                        <h3>50+</h3>
+                        <p>Mitra Industri</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>7</h3>
+                        <p>Kompetensi Keahlian</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>95%</h3>
+                        <p>Serapan Kerja</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kolom Kanan: Video Profil Gedung Sekolah (Autoplay) -->
+            <div class="hero-image-wrapper">
+                <div class="building-frame">
+                    <video id="heroVideo" autoplay muted loop playsinline poster="gedung-smk.jpg">
+                        <source src="profil-smk.mp4" type="video/mp4">
+                        Browser Anda tidak mendukung pemutaran video HTML5.
+                    </video>
+                    <button type="button" id="muteToggleBtn" class="video-mute-btn" aria-label="Atur Suara Video">
+                        🔇 Suara Mati
+                    </button>
+                </div>
+            </div>
+    </section>
+
+    <!-- KOMPETENSI KEAHLIAN (7 JURUSAN + PROFIL + FOTO SISWA PRAKTIK) -->
+    <section id="jurusan" class="section programs">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">7 Program Keahlian Unggulan</span>
+                <h2>Profil Kompetensi Keahlian & Praktik Industri</h2>
+                <p>Pembelajaran vokasi berbasis praktik langsung di bengkel, dapur industri, maupun laboratorium berstandar dunia kerja.</p>
+            </div>
+
+            <div class="program-grid">
+
+                <!-- 1. TKJ -->
+                <article class="program-card">
+                    <div class="practice-photo">
+                        <img src="praktik-tkj.png" alt="Siswa Praktik Teknik Komputer dan Jaringan">
+                        <span class="jurusan-badge">TKJ</span>
+                    </div>
+                    <div class="program-body">
+                        <h3>Teknik Komputer dan Jaringan</h3>
+                        <p class="program-desc">
+                            Membekali siswa dengan keahlian instalasi jaringan fiber optik (FTTH), penyambungan kabel dengan fusion splicer, konfigurasi router MikroTik, administrasi server Linux/Windows, hingga keamanan jaringan komputer.
+                        </p>
+                        <div class="program-skills">
+                            <strong>Kompetensi Utama:</strong>
+                            <ul>
+                                <li>Instalasi & Troubleshooting Fiber Optik</li>
+                                <li>Administrasi Infrastruktur Jaringan & Server</li>
+                                <li>Konfigurasi Wireless & Manajemen Bandwidth</li>
+                            </ul>
+                        </div>
+                        <div class="program-career">
+                            <span>Prospek:</span> Network Engineer, Teknisi ISP, IT Support
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. TITL -->
+                <article class="program-card">
+                    <div class="practice-photo">
+                        <img src="praktik-titl.png" alt="Siswa Praktik Teknik Instalasi Tenaga Listrik">
+                        <span class="jurusan-badge">TITL</span>
+                    </div>
+                    <div class="program-body">
+                        <h3>Teknik Instalasi Tenaga Listrik</h3>
+                        <p class="program-desc">
+                            Fokus pada perancangan, pemasangan, dan pemeliharaan sistem kelistrikan penerangan bangunan, panel kontrol industri, instalasi motor listrik 3 fasa, serta otomasi berbasis Programmable Logic Controller (PLC).
+                        </p>
+                        <div class="program-skills">
+                            <strong>Kompetensi Utama:</strong>
+                            <ul>
+                                <li>Instalasi Penerangan & Tenaga Listrik Gedung</li>
+                                <li>Perakitan Panel Kontrol & Otomasi PLC</li>
+                                <li>Perawatan & Perbaikan Motor Listrik</li>
+                            </ul>
+                        </div>
+                        <div class="program-career">
+                            <span>Prospek:</span> Teknisi Listrik Industri, Kontraktor ME, Operator Panel
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. TEKNIK PEMESINAN -->
+                <article class="program-card">
+                    <div class="practice-photo">
+                        <img src="praktik-tp.png" alt="Siswa Praktik Teknik Pemesinan">
+                        <span class="jurusan-badge">TPM</span>
+                    </div>
+                    <div class="program-body">
+                        <h3>Teknik Pemesinan</h3>
+                        <p class="program-desc">
+                            Mempelajari proses manufaktur logam presisi mulai dari gambar teknik CAD/CAM, pengoperasian mesin bubut, mesin frais (milling), mesin gerinda, hingga pemrograman mesin CNC berstandar pabrik manufaktur.
+                        </p>
+                        <div class="program-skills">
+                            <strong>Kompetensi Utama:</strong>
+                            <ul>
+                                <li>Pengoperasian Mesin Bubut & Frais Konvensional</li>
+                                <li>Pemrograman & Operasional Mesin CNC</li>
+                                <li>Gambar Teknik Manufaktur (AutoCAD / Inventor)</li>
+                            </ul>
+                        </div>
+                        <div class="program-career">
+                            <span>Prospek:</span> Operator CNC, Machinist Manufaktur, Drafter CAD
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. TEKNIK SEPEDA MOTOR -->
+                <article class="program-card">
+                    <div class="practice-photo">
+                        <img src="praktik-tsm.png" alt="Siswa Praktik Teknik Sepeda Motor">
+                        <span class="jurusan-badge">TSM</span>
+                    </div>
+                    <div class="program-body">
+                        <h3>Teknik Sepeda Motor</h3>
+                        <p class="program-desc">
+                            Menguasai perawatan berkala, overhaul mesin, sistem kelistrikan bodi, sasis suspensi, serta diagnosis kerusakan sistem injeksi elektronik sepeda motor modern dengan standar bengkel resmi (AHASS / dealer).
+                        </p>
+                        <div class="program-skills">
+                            <strong>Kompetensi Utama:</strong>
+                            <ul>
+                                <li>Tune-Up & Overhaul Mesin Sepeda Motor</li>
+                                <li>Diagnostik Sistem Injeksi (PGM-FI / ECU)</li>
+                                <li>Manajemen & Pelayanan Bengkel Resmi</li>
+                            </ul>
+                        </div>
+                        <div class="program-career">
+                            <span>Prospek:</span> Mekanik Dealer Resmi, Service Advisor, Wirausaha Bengkel
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. TEKNIK KENDARAAN RINGAN -->
+                <article class="program-card">
+                    <div class="practice-photo">
+                        <img src="praktik-tkr.png" alt="Siswa Praktik Teknik Kendaraan Ringan">
+                        <span class="jurusan-badge">TKR</span>
+                    </div>
+                    <div class="program-body">
+                        <h3>Teknik Kendaraan Ringan</h3>
+                        <p class="program-desc">
+                            Menyiapkan teknisi mobil profesional yang terampil dalam perawatan mesin bensin & diesel, sistem pemindah tenaga (transmisi), sistem rem ABS, kelistrikan AC mobil, serta pembacaan sensor melalui engine scanner.
+                        </p>
+                        <div class="program-skills">
+                            <strong>Kompetensi Utama:</strong>
+                            <ul>
+                                <li>Perawatan Mesin EFI & Common Rail Diesel</li>
+                                <li>Sistem Sasis, Transmisi & Spooring-Balancing</li>
+                                <li>Kelistrikan Otomotif & Air Conditioning (AC)</li>
+                            </ul>
+                        </div>
+                        <div class="program-career">
+                            <span>Prospek:</span> Teknisi Otomotif Roda Empat, Foreman Bengkel, Quality Control
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. KULINER -->
+                <article class="program-card">
+                    <div class="practice-photo">
+                        <img src="praktik-kuliner.png" alt="Siswa Praktik Kuliner">
+                        <span class="jurusan-badge">KULINER</span>
+                    </div>
+                    <div class="program-body">
+                        <h3>Kuliner</h3>
+                        <p class="program-desc">
+                            Mengembangkan kreativitas dan standar higienitas pengolahan masakan Nusantara, Kontinental, Oriental, serta seni Pastry & Bakery lengkap dengan teknik plating dan manajemen usaha jasa boga.
+                        </p>
+                        <div class="program-skills">
+                            <strong>Kompetensi Utama:</strong>
+                            <ul>
+                                <li>Pengolahan Hidangan Nusantara & Kontinental</li>
+                                <li>Pastry, Bakery & Cake Decoration</li>
+                                <li>Keamanan Pangan (HACCP) & Food Plating</li>
+                            </ul>
+                        </div>
+                        <div class="program-career">
+                            <span>Prospek:</span> Chef Hotel/Restoran, Baker, Wirausaha Catering & Kafe
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. PERHOTELAN -->
+                <article class="program-card">
+                    <div class="practice-photo">
+                        <img src="praktik-perhotelan.png" alt="Siswa Praktik Perhotelan">
+                        <span class="jurusan-badge">PERHOTELAN</span>
+                    </div>
+                    <div class="program-body">
+                        <h3>Perhotelan</h3>
+                        <p class="program-desc">
+                            Membentuk tenaga profesional industri hospitality yang komunikatif, berpenampilan prima, dan menguasai operasional Front Office, Housekeeping, Laundry, serta layanan prima tamu hotel berbintang.
+                        </p>
+                        <div class="program-skills">
+                            <strong>Kompetensi Utama:</strong>
+                            <ul>
+                                <li>Operasional Front Office & Reservasi Digital</li>
+                                <li>Tata Graha (Housekeeping) & Laundry Service</li>
+                                <li>Hospitality English & Grooming Standar Hotel</li>
+                            </ul>
+                        </div>
+                        <div class="program-career">
+                            <span>Prospek:</span> Receptionist, Housekeeping Staff, Cruise Line & Resort
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFIL & VISI MISI -->
+    <section id="profil" class="section about">
+        <div class="container about-grid">
+            <div class="about-text">
+                <span class="section-tag">Profil Sekolah</span>
+                <h2>Bertumbuh, Kompak, Bahagia</h2>
+                <p>SMK Muhammadiyah Mungkid berlokasi strategis di Kabupaten Magelang. Kami memadukan pendidikan karakter Islami dengan penguasaan 7 kompetensi keahlian berstandar industri nasional maupun internasional.</p>
+                <ul class="feature-list">
+                    <li>Pembelajaran berbasis Teaching Factory (TeFa) dan proyek nyata</li>
+                    <li>Pembiasaan karakter religius, kedisiplinan, dan kepanduan Hizbul Wathan</li>
+                    <li>Uji Sertifikasi Kompetensi melalui Lembaga Sertifikasi Profesi (LSP)</li>
+                </ul>
+            </div>
+
+            <div class="about-cards">
+                <div class="info-card">
+                    <h3>Visi SMK Muhammadiyah Mungkid</h3>
+                    <p>"Terwujudnya tamatan yang berakhlak mulia, kompeten, mandiri, berjiwa wirausaha, dan mampu bersaing di era global."</p>
+                </div>
+                <div class="info-card accent-card">
+                    <h3>Budaya Kerja Industri (5R)</h3>
+                    <p>Membiasakan budaya <strong>Ringkas, Rapi, Resik, Rawat, dan Rajin</strong> di seluruh area bengkel, dapur praktik, hotel latih, dan laboratorium.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FASILITAS & BKK -->
+    <section id="fasilitas" class="section facilities">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Fasilitas & Penyaluran Kerja</span>
+                <h2>Ekosistem Belajar & BKK Industri</h2>
+            </div>
+
+            <div class="facility-grid">
+                <div class="facility-card">
+                    <h4>Bengkel & Workshop Standar Industri</h4>
+                    <p>Dilengkapi peralatan praktik modern untuk jurusan Otomotif, Pemesinan CNC, dan Instalasi Listrik.</p>
+                </div>
+                <div class="facility-card">
+                    <h4>Lab Fiber Optik, Kitchen & Edotel</h4>
+                    <p>Fasilitas Fusion Splicer & MikroTik untuk TKJ, dapur standar industri untuk Kuliner, serta kamar praktik Perhotelan.</p>
+                </div>
+                <div class="facility-card">
+                    <h4>E-Learning & CBT Moodle</h4>
+                    <p>Pembelajaran digital terintegrasi untuk materi ajar, modul praktik, dan evaluasi berbasis komputer.</p>
+                </div>
+                <div class="facility-card" id="bkk">
+                    <h4>Bursa Kerja Khusus (BKK)</h4>
+                    <p>Menjembatani lulusan dengan 50+ perusahaan mitra untuk rekrutmen langsung sebelum kelulusan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER PPDB -->
+    <section id="ppdb" class="ppdb-section">
+        <div class="container ppdb-banner">
+            <div>
+                <h2>Penerimaan Peserta Didik Baru (PPDB) 2027/2028</h2>
+                <p>Pilih salah satu dari 7 Kompetensi Keahlian unggulan dan raih kesempatan beasiswa prestasi.</p>
+            </div>
+            <a href="#kontak" class="btn btn-gold">Hubungi Panitia PPDB</a>
+        </div>
+    </section>
+
+    <!-- FOOTER & KONTAK -->
+    <footer id="kontak" class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>SMK Muhammadiyah Mungkid</h3>
+                <p>Sekolah Pusat Keunggulan di Kabupaten Magelang. Mencetak generasi vokasi yang unggul, Islami, dan siap kerja.</p>
+            </div>
+            <div>
+                <h4>Alamat & Kontak</h4>
+                <p>JL. PEMANDIAN BLABAK KARANGGAYAM, Kec. Mungkid, Kab. Magelang, Prov. Jawa Tengah, Kode Pos: 56551</p>
+                <p>Email: smkmuhmungkid.sch.id</p>
+                <p>Telp: (0293) 782XXX</p>
+            </div>
+            <div>
+                <h4>Menu Utama</h4>
+                <ul>
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#profil">Profil</a></li>
+                    <li><a href="#jurusan">Kompetensi Keahlian</a></li>
+                    <li><a href="#fasilitas">Fasilitas</a></li>
+                    <li><a href="#bkk">BKK & Industri</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-content">
+                <p>© 2026 SMK Muhammadiyah Mungkid - Magelang. All Rights Reserved.</p>
+                <p class="creator-credit">Dikembangkan oleh <strong>Baetoha</strong> • PESERTA TRAINING IDN- WEB PROGRAMMING BASIC</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script Toggle Menu Mobile -->
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+
+    <!-- Script Autoplay & Kontrol Suara Video Gedung -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const heroVideo = document.getElementById('heroVideo');
+            const muteToggleBtn = document.getElementById('muteToggleBtn');
+
+            if (heroVideo) {
+                // Memastikan video diputar otomatis (wajib muted agar diizinkan browser)
+                heroVideo.muted = true;
+                const playPromise = heroVideo.play();
+
+                if (playPromise !== undefined) {
+                    playPromise.catch(() => {
+                        // Fallback jika browser memblokir autoplay sebelum interaksi pengguna
+                        heroVideo.muted = true;
+                        heroVideo.play();
+                    });
+                }
+
+                // Tombol untuk mengaktifkan/mematikan suara video
+                muteToggleBtn.addEventListener('click', () => {
+                    heroVideo.muted = !heroVideo.muted;
+                    muteToggleBtn.textContent = heroVideo.muted ? '🔇 Suara Mati' : '🔊 Suara Aktif';
+                });
+            }
+        });
+    </script>
+
+
+
+
+</body>
+</html>
